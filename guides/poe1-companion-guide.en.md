@@ -64,7 +64,7 @@ Ask about build trends or patch news the app doesn't know, and it searches the w
 
 ### If the key setup is a hassle: trial codes
 
-If getting a key is more than you want to deal with, email help@vibestash.app with "trial code" in the subject. You get one code that covers the brain, the voice and speech recognition at once, worth about $10 to $20 of usage, enough for a few weeks with no setup. Codes are limited, one per person. Pick "Trial gateway" under Settings > Modules > Brain and paste the code into the key field.
+If getting a key is more than you want to deal with, email help@vibestash.app with "trial code" in the subject. You get one code that covers the brain, the voice and speech recognition at once, with a small amount of usage on it, enough to try it with no setup. Codes are limited, one per person. Pick "Trial gateway" under Settings > Modules > Brain and paste the code into the key field.
 
 ### Voice: switch to Fish Audio's free model
 
