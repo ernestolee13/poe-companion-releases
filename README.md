@@ -1,18 +1,22 @@
 # PoE Companion
 
 <p align="center">
-  <a href="guides/poe2-companion-start.ko.md"><img alt="PoE2 시작 가이드" src="https://img.shields.io/badge/PoE2%20%EC%8B%9C%EC%9E%91%20%EA%B0%80%EC%9D%B4%EB%93%9C-%ED%95%9C%EA%B5%AD%EC%96%B4-b8860b?style=for-the-badge"></a>
-  <a href="https://github.com/ernestolee13/poe-companion-releases/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ernestolee13/poe-companion-releases?label=Download&style=for-the-badge&color=2f6f4f"></a>
-  <a href="https://discord.gg/cTN8FhmCjs"><img alt="Discord" src="https://img.shields.io/badge/Discord-%EC%B0%B8%EC%97%AC%20%2F%20Join-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
+  <a href="https://github.com/ernestolee13/poe-companion-releases/releases/latest/download/PoE2-Companion-Setup.exe"><img alt="PoE2 Companion 받기" src="https://img.shields.io/badge/PoE2%20Companion-%EB%B0%9B%EA%B8%B0%20%28Windows%29-b8860b?style=for-the-badge&labelColor=b8860b"></a>
+  <a href="https://github.com/ernestolee13/poe-companion-releases/releases/latest/download/PoE1-Companion-Setup.exe"><img alt="PoE1 Companion 받기" src="https://img.shields.io/badge/PoE1%20Companion-%EB%B0%9B%EA%B8%B0%20%28Windows%29-2f6f4f?style=for-the-badge&labelColor=2f6f4f"></a>
+  <a href="https://discord.gg/cTN8FhmCjs"><img alt="디스코드에서 물어보기" src="https://img.shields.io/badge/Discord-%EC%A7%88%EB%AC%B8%ED%95%98%EB%9F%AC%20%EA%B0%80%EA%B8%B0-5865F2?style=for-the-badge&labelColor=5865F2&logo=discord&logoColor=white"></a>
+</p>
+<p align="center">
+  <a href="guides/poe2-companion-start.ko.md"><img alt="PoE2 시작 가이드" src="https://img.shields.io/badge/PoE2%20%EC%8B%9C%EC%9E%91%20%EA%B0%80%EC%9D%B4%EB%93%9C-%ED%95%9C%EA%B5%AD%EC%96%B4-555?style=for-the-badge"></a>
   <a href="guides/poe1-companion-guide.ko.md"><img alt="PoE1 가이드" src="https://img.shields.io/badge/PoE1%20%EA%B0%80%EC%9D%B4%EB%93%9C-%ED%95%9C%EA%B5%AD%EC%96%B4-555?style=for-the-badge"></a>
   <a href="guides/poe1-companion-guide.en.md"><img alt="PoE1 Guide" src="https://img.shields.io/badge/PoE1%20Guide-English-555?style=for-the-badge"></a>
+  <a href="https://github.com/ernestolee13/poe-companion-releases/releases/latest"><img alt="최신 판" src="https://img.shields.io/github/v/release/ernestolee13/poe-companion-releases?label=%EC%B5%9C%EC%8B%A0%20%ED%8C%90&style=for-the-badge&color=555"></a>
 </p>
 
 한국어 | [English](#english)
 
 ## 한국어
 
-PoE Companion은 패스 오브 엑자일 1과 2를 하는 동안 옆에서 같이 말해 주는 윈도우용 음성 동료입니다. 게임 로그(Client.txt)를 읽어서 지금 어느 지역인지, 방금 죽었는지, 귓속말이 왔는지를 알고 있고, 말이나 글로 물으면 계산해서 대답합니다. 대답은 목소리와 말풍선으로 나옵니다. 스팀, 독립형, 카카오 클라이언트 모두 됩니다.
+PoE Companion은 패스 오브 엑자일 1과 2를 하는 동안 옆에서 같이 말해 주는 윈도우용 음성 동료입니다. 게임 로그(Client.txt)를 읽어서 지금 어느 지역인지, 방금 죽었는지, 귓속말이 왔는지를 알고 있고, 말이나 글로 물으면 계산해서 대답합니다. 대답은 목소리와 말풍선으로 나옵니다. 스팀, 독립형, 카카오 클라이언트 모두 됩니다. 쓰다가 막히면 [디스코드](https://discord.gg/cTN8FhmCjs)에서 물어보세요.
 
 게임을 대신 조작하지는 않습니다. 클릭도, 키 입력도, 자동 거래도 없고, 게임 메모리도 읽지 않습니다. 화면 위에서 알려 주고 거드는 데까지가 역할입니다.
 
@@ -20,7 +24,7 @@ PoE Companion은 패스 오브 엑자일 1과 2를 하는 동안 옆에서 같�
 
 ### 설치
 
-1. [최신 릴리스](https://github.com/ernestolee13/poe-companion-releases/releases/latest)에서 설치 파일을 받습니다. PoE1은 `PoE1-Companion-Setup-<버전>.exe`, PoE2는 `PoE2-Companion-Setup-<버전>.exe`입니다. 두 앱은 나란히 설치해도 설정과 기록이 섞이지 않습니다.
+1. 맨 위의 「PoE2 Companion 받기」나 「PoE1 Companion 받기」 버튼을 누르면 최신 설치 파일이 바로 받아집니다. 두 앱은 나란히 설치해도 설정과 기록이 섞이지 않습니다. 바뀐 내용은 [릴리스 페이지](https://github.com/ernestolee13/poe-companion-releases/releases/latest)에 있습니다.
 2. 설치할 때 관리자 권한을 묻습니다. 카카오 클라이언트가 관리자 권한으로 뜨기 때문에 같은 권한이 필요합니다. 아직 서명이 없는 설치 파일이라 윈도우 SmartScreen 창이 한 번 뜰 수 있습니다. "추가 정보"를 누르고 "실행"을 고르면 됩니다.
 3. 게임은 창 모드나 테두리 없는 창 모드로 두세요. 전체 화면이면 오버레이가 보이지 않습니다.
 
@@ -124,7 +128,7 @@ The source code is private. This repository holds the installers and the guides.
 
 ### Install
 
-1. Download the installer from the [latest release](https://github.com/ernestolee13/poe-companion-releases/releases/latest): `PoE1-Companion-Setup-<version>.exe` for PoE1 or `PoE2-Companion-Setup-<version>.exe` for PoE2. The two apps install side by side and keep separate settings and history.
+1. The two buttons at the top download the latest installer directly: [PoE2 Companion](https://github.com/ernestolee13/poe-companion-releases/releases/latest/download/PoE2-Companion-Setup.exe) or [PoE1 Companion](https://github.com/ernestolee13/poe-companion-releases/releases/latest/download/PoE1-Companion-Setup.exe). What changed is on the [release page](https://github.com/ernestolee13/poe-companion-releases/releases/latest). The two apps install side by side and keep separate settings and history.
 2. The installer asks for administrator rights because the Kakao client runs at that level. The installer is not code-signed yet, so Windows SmartScreen may show a warning once. Choose "More info", then "Run anyway".
 3. Run the game in windowed or borderless mode. In full screen the overlays cannot be seen.
 
