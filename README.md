@@ -1,10 +1,11 @@
 # PoE Companion
 
 <p align="center">
+  <a href="guides/poe2-companion-start.ko.md"><img alt="PoE2 시작 가이드" src="https://img.shields.io/badge/PoE2%20%EC%8B%9C%EC%9E%91%20%EA%B0%80%EC%9D%B4%EB%93%9C-%ED%95%9C%EA%B5%AD%EC%96%B4-b8860b?style=for-the-badge"></a>
   <a href="https://github.com/ernestolee13/poe-companion-releases/releases/latest"><img alt="Download" src="https://img.shields.io/github/v/release/ernestolee13/poe-companion-releases?label=Download&style=for-the-badge&color=2f6f4f"></a>
   <a href="https://discord.gg/cTN8FhmCjs"><img alt="Discord" src="https://img.shields.io/badge/Discord-%EC%B0%B8%EC%97%AC%20%2F%20Join-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
-  <a href="guides/poe1-companion-guide.ko.md"><img alt="가이드" src="https://img.shields.io/badge/%EA%B0%80%EC%9D%B4%EB%93%9C-%ED%95%9C%EA%B5%AD%EC%96%B4-555?style=for-the-badge"></a>
-  <a href="guides/poe1-companion-guide.en.md"><img alt="Guide" src="https://img.shields.io/badge/Guide-English-555?style=for-the-badge"></a>
+  <a href="guides/poe1-companion-guide.ko.md"><img alt="PoE1 가이드" src="https://img.shields.io/badge/PoE1%20%EA%B0%80%EC%9D%B4%EB%93%9C-%ED%95%9C%EA%B5%AD%EC%96%B4-555?style=for-the-badge"></a>
+  <a href="guides/poe1-companion-guide.en.md"><img alt="PoE1 Guide" src="https://img.shields.io/badge/PoE1%20Guide-English-555?style=for-the-badge"></a>
 </p>
 
 한국어 | [English](#english)
@@ -29,10 +30,12 @@ PoE Companion은 패스 오브 엑자일 1과 2를 하는 동안 옆에서 같�
 
 1. 게임 로그 연결. 앱이 Client.txt를 먼저 찾아 보여 주고, 못 찾으면 직접 고릅니다.
 2. 대화 모델(두뇌) 고르기. 설정의 모듈 탭 맨 위에서 고릅니다. 방법은 둘 중 하나입니다.
-   - 내 키: Google AI Studio(Gemini)나 Groq에서 카드 없이 무료 키를 받아 붙여 넣고 연결 테스트를 누릅니다. OpenAI, Anthropic, DeepSeek 키나 내 PC의 Ollama, LM Studio도 됩니다.
+   - 무료로 쓰기: Google AI Studio(Gemini)나 Groq에서 카드 없이 무료 키를 받아 붙여 넣고 연결 테스트를 누릅니다. 돈은 안 들지만 답이 엉뚱하거나 요청 한도에 걸릴 때가 있습니다.
+   - 말이 잘 통하게 쓰기(권장): [openrouter.ai/keys](https://openrouter.ai/keys)에서 키를 만들고 크레딧을 조금 충전한 뒤, 프로바이더를 openrouter로 고르고 키를 붙여 넣습니다. 0.2.86부터는 모델 칸을 비워 두면 DeepSeek이 답하고, 그 전 판은 모델 칸에 `deepseek/deepseek-v4-flash-0731`을 적습니다. 대화 천 번에 2달러 안팎입니다(개발 중 평가 8,900여 턴 평균).
+   - 그 밖에 OpenAI, Anthropic, DeepSeek 키나 내 PC의 Ollama, LM Studio도 됩니다.
    - 체험 코드: help@vibestash.app 로 요청하면 한 사람에 하나씩 드립니다. 프로바이더를 "체험 게이트웨이 (trial)"로 고르고 코드를 붙여 넣으면 두뇌, 목소리, 음성 인식이 한꺼번에 켜집니다. 금액 한도가 있는 코드라 다 쓰면 내 키로 바꾸면 됩니다.
 
-저장하고 설정 창 위쪽의 "시작하기"를 누르면 동료가 켜집니다. 목소리와 음성 인식은 키 없이도 기본값으로 돌아갑니다. 목소리를 더 자연스럽게 하고 싶으면 Fish Audio 무료 키를 넣으면 됩니다. 단계별 화면은 [화면으로 보는 설정 안내](guides/poe1-companion-setup-visual.ko.md)에 있습니다.
+저장하고 설정 창 위쪽의 "시작하기"를 누르면 동료가 켜집니다. 목소리와 음성 인식은 키 없이도 기본값으로 돌아갑니다. 다만 목소리는 웬만하면 [Fish Audio](https://fish.audio/app/api-keys/) 무료 키를 넣기를 권합니다. 기본 음성보다 훨씬 자연스럽습니다. 단계별 화면은 [화면으로 보는 설정 안내](guides/poe1-companion-setup-visual.ko.md)에 있습니다.
 
 ### 할 수 있는 것
 
@@ -42,7 +45,7 @@ PoE Companion은 패스 오브 엑자일 1과 2를 하는 동안 옆에서 같�
 - Wealthy Exile 연동(PoE1). 보관함 가치를 읽고, "파밍 측정 시작"과 "파밍 끝"으로 시간당 수익을 계산합니다.
 - 크래프팅 확률, 공략 사이트와 유튜브의 PoB 불러오기, 막 가이드, 패치노트 찾기.
 - 기억과 메모. 플레이어 노트, 참고 빌드, 함께한 날수에 따라 달라지는 친밀도를 기억합니다.
-- 말투와 모습. 기본 캐릭터는 세린이고, 이름, 호칭, 성격, 모습(2D, 3D)을 내 취향대로 바꿀 수 있습니다.
+- 말투와 모습. 처음 켜면 기본 캐릭터 리브가 톱니바퀴 모습으로 나오고, Live2D 약관에 한 번 동의하면 2D 캐릭터 히요리로 바뀝니다. 하루(3D), 피코, 세린도 들어 있고, 이름, 호칭, 성격, 모습은 내 취향대로 바꿀 수 있습니다. 아래 대화 예시의 세린은 그중 하나입니다.
 
 PoE2 Companion은 같은 앱의 PoE2판입니다. 보관함 가치와 캠페인 모닥불 이야기는 PoE1에서만 됩니다.
 
@@ -131,10 +134,12 @@ A character appears on screen. Click it and the "Get started" checklist walks yo
 
 1. Connect the game log. The app looks for Client.txt first; pick it by hand if it is not found.
 2. Choose a language model ("brain") at the top of the Modules tab in settings. Either way works.
-   - Your own key: get a free key from Google AI Studio (Gemini) or Groq without a card, paste it and press the connection test. OpenAI, Anthropic and DeepSeek keys work too, and so do Ollama or LM Studio on your own PC.
+   - Free: get a free key from Google AI Studio (Gemini) or Groq without a card, paste it and press the connection test. It costs nothing, but answers can miss and the request limit is tight.
+   - Better conversation (recommended): make a key at [openrouter.ai/keys](https://openrouter.ai/keys), add a little credit, pick the provider openrouter and paste the key. From 0.2.86 an empty model field means DeepSeek; on earlier versions type `deepseek/deepseek-v4-flash-0731` into the model field. It costs about 2 dollars per thousand turns (the average of some 8,900 eval turns during development).
+   - OpenAI, Anthropic and DeepSeek keys work too, and so do Ollama or LM Studio on your own PC.
    - A trial code: ask help@vibestash.app and you get one code per person. Pick the provider "Trial gateway (trial)" and paste the code. It turns on the brain, voice and speech recognition at once. The code has a spending limit; when it runs out, switch to your own key.
 
-Save, then press "Start" at the top of the settings window. Voice and speech recognition work with defaults and no keys. For a more natural voice, add a free Fish Audio key. Step-by-step screenshots are in the [setup guide with screens](guides/poe1-companion-setup-visual.en.md).
+Save, then press "Start" at the top of the settings window. Voice and speech recognition work with defaults and no keys. For the voice, a free [Fish Audio](https://fish.audio/app/api-keys/) key is recommended: it sounds much more natural than the default. Step-by-step screenshots are in the [setup guide with screens](guides/poe1-companion-setup-visual.en.md).
 
 ### What it does
 
@@ -144,7 +149,7 @@ Save, then press "Start" at the top of the settings window. Voice and speech rec
 - Wealthy Exile link (PoE1): reads your stash value and, with "start farming" and "end farming", works out the profit per hour.
 - Crafting odds, importing PoB links from guide sites and YouTube, act guide steps, patch notes.
 - Memory and notes: player notes, reference builds, and a closeness that grows with the days you have played together.
-- Voice and looks: the default character is Serin; name, form of address, personality and appearance (2D or 3D) are yours to change.
+- Voice and looks: on first start the default character, Liv, appears as a gear, and becomes the 2D character Hiyori once you agree to the Live2D terms. Haru (3D), Pico and Serin are included too; name, form of address, personality and appearance are yours to change. Serin in the examples below is one of them.
 
 PoE2 Companion is the PoE2 edition of the same app. Stash value and the campaign campfire talk are PoE1 only.
 
