@@ -103,6 +103,7 @@ PoE2 Companion은 같은 앱의 PoE2판입니다. 보관함 가치와 캠페인 
 - [소개서](guides/poe1-companion-intro.ko.md): 할 수 있는 것과 못 하는 것, 무료로 시작하는 법
 - [활용 가이드](guides/poe1-companion-guide.ko.md): 설정과 문제 해결
 - [화면으로 보는 설정 안내](guides/poe1-companion-setup-visual.ko.md)
+- [PoE2 처음 시작하기](guides/poe2-companion-start.ko.md): PoE2 Companion 설치부터 첫 질문까지
 
 ### 문의
 
