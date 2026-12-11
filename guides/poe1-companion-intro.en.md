@@ -88,7 +88,7 @@ Cloud recognition is usually better at Korean, but local recognition is enough t
 
 - Your API keys are stored only in a config file on your own PC. Nothing is sent to us. Apart from the optional trial gateway the app has no server of ours; the only outside call of its own is the update check against GitHub.
 - Your questions, whispers, chat lines, and item text go to the chat model provider you picked. Their terms apply.
-- One exception is a trial token ("Trial gateway"). Your questions then pass through a gateway the developer runs, on their way to Anthropic. The gateway does not store or log what you say; it keeps only usage numbers per token (tokens used and cost). Put in your own key instead and the gateway is not involved.
+- One exception is a trial token ("Trial gateway"). Your questions then pass through a gateway the developer runs, on their way to the model provider (Anthropic, or DeepSeek through OpenRouter for some codes). The gateway does not store or log what you say. It keeps the tokens used and the cost per token, and for each request the names of the app features (tools) involved. It never keeps your sentence, the reply, what was passed to a feature or what a feature returned. Put in your own key instead and the gateway is not involved.
 - Free tiers may use your input to improve or train their models. Do not say anything sensitive.
 - Text for speech goes to the voice service you picked. With local recognition, your microphone audio never leaves the PC.
 - Price lookups go to the official trade site and poe.ninja. Finding a PoB on YouTube goes to YouTube, and reading a build guide goes to that guide's site.
