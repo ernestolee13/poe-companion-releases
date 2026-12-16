@@ -12,6 +12,11 @@
   <a href="https://github.com/ernestolee13/poe-companion-releases/releases/latest"><img alt="최신 판" src="https://img.shields.io/github/v/release/ernestolee13/poe-companion-releases?label=%EC%B5%9C%EC%8B%A0%20%ED%8C%90&style=for-the-badge&color=555"></a>
 </p>
 
+<p align="center">
+  <img src="guides/img/poe-companion-in-game.jpg" alt="PoE2 플레이 화면 위에 패시브 트리 비교 오버레이, Companion 피드, 기본 톱니 캐릭터가 함께 표시된 모습" width="900">
+</p>
+<p align="center"><sub>PoE2 플레이 영상과 실제 Companion 화면을 합친 사용 예시 · 기본 톱니 캐릭터, 대화 피드, 패시브 비교</sub></p>
+
 한국어 | [English](#english)
 
 ## 한국어
