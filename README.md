@@ -52,7 +52,11 @@ PoE Companion은 패스 오브 엑자일 1과 2를 하는 동안 옆에서 같�
 - PoB 엔진으로 빌드를 계산합니다. 아이템, 젬, 패시브를 바꾸면 딜과 생존력이 얼마나 달라지는지, 오라를 켜면 예약이 얼마나 드는지, 내 빌드의 약한 곳이 어디인지 말해 줍니다. 예산에 맞춘 장비 업그레이드 계획도 짭니다.
 - 시세와 거래소. 공식 거래소와 poe.ninja 자료로 시세를 답하고, 아이템에 커서를 두고 Ctrl+D를 누르면 빠른 시세 패널, Alt+D를 누르면 정밀 감정이 뜹니다.
 - Wealthy Exile 연동(PoE1). 보관함 가치를 읽고, "파밍 측정 시작"과 "파밍 끝"으로 시간당 수익을 계산합니다.
-- 크래프팅 확률, 공략 사이트와 유튜브의 PoB 불러오기, 막 가이드, 패치노트 찾기.
+- 패치노트로 물어보기. "1.0에서 뭐가 바뀌었어?"처럼 물으면 공식 패치노트를 찾아 읽고 답합니다.
+- 링크 읽기. 설정의 도구 탭에서 인앱 링크 읽기를 켜면 poe.ninja 캐릭터, Mobalytics 가이드, 공개 글 링크를 앱 안 브라우저로 열어 읽습니다. 공략 사이트와 유튜브 영상에 붙은 PoB도 불러옵니다.
+- 가이드 단계 메모와 패시브 트리 비교. Mobalytics 가이드를 저장하면 레벨 구간별 스킬과 패시브를 메모해 두고, 게임 중에 "41레벨인데 뭐 연결해?"처럼 물으면 그 단계로 답합니다. 가이드의 패시브 트리를 게임 화면 위에 띄워 내 트리와 비교할 수도 있습니다.
+- 크래프팅. 확률 계산에 더해 초반 장비에 쓰는 에센스, 합금, 진홍 구리 같은 재료와 1.0 엔드게임 크래프팅 기본 지식이 들어 있습니다. 내 방법이 따로 있으면 플레이어 노트에 적거나 "기억해 줘"라고 말해 두세요. 그다음부터 그것까지 같이 보고 답해서, 쓸수록 나만의 팁 도우미가 됩니다.
+- 캠페인 막 가이드.
 - 기억과 메모. 플레이어 노트, 참고 빌드, 함께한 날수에 따라 달라지는 친밀도를 기억합니다.
 - 말투와 모습. 처음 켜면 기본 캐릭터 리브가 톱니바퀴 모습으로 나오고, Live2D 약관에 한 번 동의하면 2D 캐릭터 히요리로 바뀝니다. 하루(3D), 피코, 세린도 들어 있고, 이름, 호칭, 성격, 모습은 내 취향대로 바꿀 수 있습니다. 아래 대화 예시의 세린은 그중 하나입니다.
 
@@ -116,6 +120,7 @@ PoE2 Companion은 같은 앱의 PoE2판입니다. 보관함 가치와 캠페인 
 - [활용 가이드](guides/poe1-companion-guide.ko.md): 설정과 문제 해결
 - [화면으로 보는 설정 안내](guides/poe1-companion-setup-visual.ko.md)
 - [PoE2 처음 시작하기](guides/poe2-companion-start.ko.md): PoE2 Companion 설치부터 첫 질문까지
+- [소개 영상](https://youtu.be/YncdQv1nvQk): 실제로 쓰는 모습
 
 ### 문의
 
@@ -156,7 +161,11 @@ Save, then press "Start" at the top of the settings window. Voice and speech rec
 - Calculates builds with the Path of Building engine: what changing an item, gem or passive does to damage and survivability, what an aura reserves, where your build is weak, and a gear upgrade plan for a budget.
 - Prices and trade, from the official trade site and poe.ninja. Hover an item and press Ctrl+D for a quick price panel or Alt+D for a detailed appraisal.
 - Wealthy Exile link (PoE1): reads your stash value and, with "start farming" and "end farming", works out the profit per hour.
-- Crafting odds, importing PoB links from guide sites and YouTube, act guide steps, patch notes.
+- Ask from the patch notes: ask "what changed in 1.0?" and it finds and reads the official patch notes before answering.
+- Link reading: turn on in-app link reading in the Tools tab of the settings, and it opens poe.ninja characters, Mobalytics guides and public posts in its own browser and reads them. It also imports PoB links from guide sites and YouTube videos.
+- Guide step notes and passive tree comparison: save a Mobalytics guide and it notes the skills and passives for each level range, so in game you can ask "I'm level 41, what do I link?". It can also show the guide's passive tree over the game screen next to yours.
+- Crafting: on top of the odds, it knows the early-gear materials (essences, alloys, Sanguar resin and the like) and the basics of 1.0 endgame crafting. If you have your own method, write it in a player note or say "remember this"; from then on it answers with that too, so the more you use it the more it becomes your own tip helper.
+- Campaign act guide steps.
 - Memory and notes: player notes, reference builds, and a closeness that grows with the days you have played together.
 - Voice and looks: on first start the default character, Liv, appears as a gear, and becomes the 2D character Hiyori once you agree to the Live2D terms. Haru (3D), Pico and Serin are included too; name, form of address, personality and appearance are yours to change. Serin in the examples below is one of them.
 
@@ -219,6 +228,7 @@ It is built to say what it does not know and to give numbers only for what it ca
 - [Overview](guides/poe1-companion-intro.en.md): what it can and cannot do, starting for free
 - [Guide](guides/poe1-companion-guide.en.md): settings and troubleshooting
 - [Setup guide with screens](guides/poe1-companion-setup-visual.en.md)
+- [Video walkthrough](https://youtu.be/YncdQv1nvQk) (Korean): the app in use
 
 ### Contact
 
