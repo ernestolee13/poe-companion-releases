@@ -4,6 +4,7 @@
   <a href="https://github.com/ernestolee13/poe-companion-releases/releases/latest/download/PoE2-Companion-Setup.exe"><img alt="PoE2 Companion 받기" src="https://img.shields.io/badge/PoE2%20Companion-%EB%B0%9B%EA%B8%B0%20%28Windows%29-b8860b?style=for-the-badge&labelColor=b8860b"></a>
   <a href="https://github.com/ernestolee13/poe-companion-releases/releases/latest/download/PoE1-Companion-Setup.exe"><img alt="PoE1 Companion 받기" src="https://img.shields.io/badge/PoE1%20Companion-%EB%B0%9B%EA%B8%B0%20%28Windows%29-2f6f4f?style=for-the-badge&labelColor=2f6f4f"></a>
   <a href="https://discord.gg/cTN8FhmCjs"><img alt="디스코드에서 물어보기" src="https://img.shields.io/badge/Discord-%EC%A7%88%EB%AC%B8%ED%95%98%EB%9F%AC%20%EA%B0%80%EA%B8%B0-5865F2?style=for-the-badge&labelColor=5865F2&logo=discord&logoColor=white"></a>
+  <a href="https://www.youtube.com/@backseat-ai"><img alt="유튜브에서 쓰는 모습 보기" src="https://img.shields.io/badge/YouTube-%EC%93%B0%EB%8A%94%20%EB%AA%A8%EC%8A%B5%20%EB%B3%B4%EA%B8%B0-FF0000?style=for-the-badge&labelColor=FF0000&logo=youtube&logoColor=white"></a>
 </p>
 <p align="center">
   <a href="guides/poe2-companion-start.ko.md"><img alt="PoE2 시작 가이드" src="https://img.shields.io/badge/PoE2%20%EC%8B%9C%EC%9E%91%20%EA%B0%80%EC%9D%B4%EB%93%9C-%ED%95%9C%EA%B5%AD%EC%96%B4-555?style=for-the-badge"></a>
