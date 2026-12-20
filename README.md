@@ -111,6 +111,7 @@ PoE2 Companion은 같은 앱의 PoE2판입니다. 보관함 가치와 캠페인 
 - API 키는 내 PC의 설정 파일에만 저장되고 개발자 서버로 보내지 않습니다. 새 버전 확인만 GitHub에 접속합니다.
 - 대화 내용, 귓속말, 아이템 정보는 내가 고른 대화 모델 회사로 갑니다. 그 회사의 약관이 적용되고, 무료 등급은 입력이 서비스 개선에 쓰일 수 있으니 민감한 내용은 말하지 마세요.
 - 체험 코드를 쓰면 질문이 개발자가 운영하는 게이트웨이를 거쳐 Anthropic으로 갑니다. 게이트웨이는 대화 내용을 저장하지 않고 코드별로 쓴 양과 금액만 남깁니다. 내 키를 넣으면 게이트웨이를 거치지 않습니다.
+- 설치를 구분하고 체험 코드를 처리하기 위해, 설치하거나 업데이트한 뒤 처음 켤 때 무작위로 만든 설치 번호와 앱 버전을 체험 코드 서버로 보냅니다. 그 밖의 정보는 보내지 않습니다.
 - 기본 음성 인식은 내 PC 안에서 돌아가서 마이크 소리가 밖으로 나가지 않습니다.
 - 거래소 로그인은 앱 안 브라우저에서 직접 합니다. 비밀번호는 앱이 보지 않고, 로그인 쿠키만 이 PC에 암호화해 둡니다.
 - 버그 신고는 자동으로 전송되지 않고, 내용을 확인한 뒤 내가 직접 붙여 넣을 때만 나갑니다. 로그에는 API 키, 체험 코드, 거래소 쿠키가 남지 않습니다.
@@ -220,6 +221,7 @@ It is built to say what it does not know and to give numbers only for what it ca
 - API keys stay in the settings file on your PC and are never sent to the developer. Only the update check connects to GitHub.
 - Your chat, whispers and item data go to the model company you choose, under that company's terms. Free tiers may use inputs to improve their service, so do not say anything sensitive.
 - With a trial code, questions go through a gateway run by the developer to Anthropic. The gateway stores no conversation content, only the amount used and its cost per code. With your own key the gateway is not involved.
+- To tell installs apart and to handle trial codes, the app sends a randomly generated install number and the app version to the trial code server once, the first time it starts after an install or an update. Nothing else is sent.
 - The default speech recognition runs on your PC, so microphone audio does not leave it.
 - Trade site login happens in the app's own browser. The app never sees your password, and only the login cookie is stored, encrypted, on this PC.
 - Bug reports are never sent automatically; they go out only when you review the text and paste it yourself. Logs do not contain API keys, trial codes or trade cookies.
