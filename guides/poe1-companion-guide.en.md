@@ -64,7 +64,7 @@ Ask about build trends or patch news the app doesn't know, and it searches the w
 
 ### If the key setup is a hassle: trial codes
 
-If getting a key is more than you want to deal with, email help@vibestash.app with "trial code" in the subject. You get one code that covers the brain, the voice and speech recognition at once, with a small amount of usage on it, enough to try it with no setup. Codes are limited, one per person. Pick "Trial gateway" under Settings > Modules > Brain and paste the code into the key field.
+If you'd prefer to skip getting a key, ask for a trial code on the [Discord server](https://discord.gg/cTN8FhmCjs). You get one code that covers the brain, the voice and speech recognition at once, with a small amount of usage on it, enough to try it with no setup. Codes are limited, one per person. Pick "Trial gateway" under Settings > Modules > Brain and paste the code into the key field.
 
 ### Voice: switch to Fish Audio's free model
 
@@ -329,7 +329,7 @@ If the table does not help, use Settings > System > Report a bug.
 2. Check it, copy it and paste it into the bug report channel on Discord. A long report is split into several copies. The app sends nothing by itself.
 3. Use "Open log file (to attach)" and attach the log too. It shows where things got stuck and makes fixing much faster. API keys, trial codes and trade cookies are never written to the log.
 
-If Discord is not your thing, email help@vibestash.app. The Discord server "PoE Companion" (https://discord.gg/cTN8FhmCjs) and the guides also open from Settings > System > Community and contact.
+The Discord server "PoE Companion" (https://discord.gg/cTN8FhmCjs) and the guides also open from Settings > System > Community and contact.
 
 Log file: `%APPDATA%\@game-companion\desktop-poe1\logs\companion.log`
 Data folder: `<your user folder>\.companion\poe1\` (kept apart from PoE2 data)
@@ -338,4 +338,4 @@ Data folder: `<your user folder>\.companion\poe1\` (kept apart from PoE2 data)
 
 Your API keys live only in a config file on your PC, and nothing is sent to us. The trade login cookies are kept encrypted on this PC too, and a bug report leaves only when you copy and paste it yourself. The only outside call the app makes on its own is the update check against GitHub. Whispers, chat lines, and your questions go to the chat model provider you picked. Free tiers may use your input for training. The overview has the details.
 
-Contact: help@vibestash.app, Discord https://discord.gg/cTN8FhmCjs
+Contact: Discord https://discord.gg/cTN8FhmCjs

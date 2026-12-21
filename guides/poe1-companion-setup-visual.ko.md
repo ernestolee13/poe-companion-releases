@@ -32,7 +32,7 @@
 ## 3-1. 체험 코드로 시작하면
 
 - 프로바이더를 "체험 게이트웨이 (trial)"로 고르고 API 키 칸에 받은 코드를 붙여 넣습니다. 연결 테스트, 저장은 같습니다.
-- 코드 하나로 두뇌, 목소리, 음성 인식이 같이 켜집니다. 코드는 help@vibestash.app 로 요청하면 드립니다(한 사람에 하나).
+- 코드 하나로 두뇌, 목소리, 음성 인식이 같이 켜집니다. 코드는 [디스코드 서버](https://discord.gg/cTN8FhmCjs)에서 요청하시면 드립니다(한 사람에 하나).
 
 ![3-1. 체험 코드로 시작하면](img/setup/ko/G2-modules-trial.jpg)
 
@@ -115,4 +115,4 @@
 - [소개서](https://github.com/ernestolee13/poe-companion-releases/blob/main/guides/poe1-companion-intro.ko.md)
 - [디스코드 "PoE Companion"](https://discord.gg/cTN8FhmCjs)
 
-PoE1 Companion 0.1.11 화면(2026-11-13), 글은 0.1.66 기준. 문의 help@vibestash.app
+PoE1 Companion 0.1.11 화면(2026-11-13), 글은 0.1.66 기준.

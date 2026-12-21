@@ -43,7 +43,7 @@ PoE Companion은 패스 오브 엑자일 1과 2를 하는 동안 옆에서 같�
    - 무료로 쓰기: Google AI Studio(Gemini)나 Groq에서 카드 없이 무료 키를 받아 붙여 넣고 연결 테스트를 누릅니다. 돈은 안 들지만 답이 엉뚱하거나 요청 한도에 걸릴 때가 있습니다.
    - 말이 잘 통하게 쓰기(권장): [openrouter.ai/keys](https://openrouter.ai/keys)에서 키를 만들고 크레딧을 조금 충전한 뒤, 프로바이더를 openrouter로 고르고 키를 붙여 넣습니다. 0.2.86부터는 모델 칸을 비워 두면 DeepSeek이 답하고, 그 전 판은 모델 칸에 `deepseek/deepseek-v4-flash-0731`을 적습니다. 대화 천 번에 2달러 안팎입니다(개발 중 평가 8,900여 턴 평균).
    - 그 밖에 OpenAI, Anthropic, DeepSeek 키나 내 PC의 Ollama, LM Studio도 됩니다.
-   - 체험 코드: help@vibestash.app 로 요청하면 한 사람에 하나씩 드립니다. 프로바이더를 "체험 게이트웨이 (trial)"로 고르고 코드를 붙여 넣으면 두뇌, 목소리, 음성 인식이 한꺼번에 켜집니다. 금액 한도가 있는 코드라 다 쓰면 내 키로 바꾸면 됩니다.
+   - 체험 코드: [디스코드 서버](https://discord.gg/cTN8FhmCjs)에서 요청하시면 한 사람에 하나씩 드립니다. 프로바이더를 "체험 게이트웨이 (trial)"로 고르고 코드를 붙여 넣으면 두뇌, 목소리, 음성 인식이 한꺼번에 켜집니다. 금액 한도가 있는 코드라 다 쓰면 내 키로 바꾸면 됩니다.
 
 저장하고 설정 창 위쪽의 "시작하기"를 누르면 동료가 켜집니다. 목소리와 음성 인식은 키 없이도 기본값으로 돌아갑니다. 다만 목소리는 웬만하면 [Fish Audio](https://fish.audio/app/api-keys/) 무료 키를 넣기를 권합니다. 기본 음성보다 훨씬 자연스럽습니다. 단계별 화면은 [화면으로 보는 설정 안내](guides/poe1-companion-setup-visual.ko.md)에 있습니다.
 
@@ -126,7 +126,6 @@ PoE2 Companion은 같은 앱의 PoE2판입니다. 보관함 가치와 캠페인 
 
 ### 문의
 
-- 메일: help@vibestash.app
 - 디스코드: https://discord.gg/cTN8FhmCjs (질문, 버그 제보, 업데이트 소식)
 - 유튜브: [Backseat AI](https://www.youtube.com/@backseat-ai) (실제 사용 영상)
 
@@ -153,7 +152,7 @@ A character appears on screen. Click it and the "Get started" checklist walks yo
    - Free: get a free key from Google AI Studio (Gemini) or Groq without a card, paste it and press the connection test. It costs nothing, but answers can miss and the request limit is tight.
    - Better conversation (recommended): make a key at [openrouter.ai/keys](https://openrouter.ai/keys), add a little credit, pick the provider openrouter and paste the key. From 0.2.86 an empty model field means DeepSeek; on earlier versions type `deepseek/deepseek-v4-flash-0731` into the model field. It costs about 2 dollars per thousand turns (the average of some 8,900 eval turns during development).
    - OpenAI, Anthropic and DeepSeek keys work too, and so do Ollama or LM Studio on your own PC.
-   - A trial code: ask help@vibestash.app and you get one code per person. Pick the provider "Trial gateway (trial)" and paste the code. It turns on the brain, voice and speech recognition at once. The code has a spending limit; when it runs out, switch to your own key.
+   - A trial code: ask on the [Discord server](https://discord.gg/cTN8FhmCjs) and you get one code per person. Pick the provider "Trial gateway (trial)" and paste the code. It turns on the brain, voice and speech recognition at once. The code has a spending limit; when it runs out, switch to your own key.
 
 Save, then press "Start" at the top of the settings window. Voice and speech recognition work with defaults and no keys. For the voice, a free [Fish Audio](https://fish.audio/app/api-keys/) key is recommended: it sounds much more natural than the default. Step-by-step screenshots are in the [setup guide with screens](guides/poe1-companion-setup-visual.en.md).
 
@@ -235,7 +234,6 @@ It is built to say what it does not know and to give numbers only for what it ca
 
 ### Contact
 
-- Email: help@vibestash.app
 - Discord: https://discord.gg/cTN8FhmCjs (questions, bug reports, release news)
 - YouTube: [Backseat AI](https://www.youtube.com/@backseat-ai) (videos of it in use)
 

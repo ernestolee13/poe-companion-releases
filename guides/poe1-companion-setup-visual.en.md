@@ -32,7 +32,7 @@ Ten steps from install to character customization. The orange boxes mark the fie
 ## 3-1. Starting with a trial code
 
 - Pick "Trial gateway (trial)" as the provider and paste the code into the API key field. Test and Save are the same.
-- One code switches on the brain, the voice and speech recognition together. Email help@vibestash.app for a code (one per person).
+- One code switches on the brain, the voice and speech recognition together. Ask for a code on the [Discord server](https://discord.gg/cTN8FhmCjs) (one per person).
 
 ![3-1. Starting with a trial code](img/setup/en/G2-modules-trial.jpg)
 
@@ -115,4 +115,4 @@ Ten steps from install to character customization. The orange boxes mark the fie
 - [Overview](https://github.com/ernestolee13/poe-companion-releases/blob/main/guides/poe1-companion-intro.en.md)
 - [Discord "PoE Companion"](https://discord.gg/cTN8FhmCjs)
 
-PoE1 Companion 0.1.11 screens (2026-11-13), text as of 0.1.66. Contact help@vibestash.app
+PoE1 Companion 0.1.11 screens (2026-11-13), text as of 0.1.66.

@@ -45,7 +45,7 @@ The installer asks for administrator rights, because the Kakao client runs as ad
 
 ## Start for free
 
-If getting a key is a hassle, there are trial codes. Email help@vibestash.app and you get one code that covers the brain, the voice and speech recognition at once, with a small amount of usage on it, one per person. Below is the do-it-yourself free route.
+If getting a key is a hassle, there are trial codes. Ask on the [Discord server](https://discord.gg/cTN8FhmCjs) and you'll get one code that covers the brain, the voice and speech recognition at once, with a small amount of usage on it, one per person. Below is the do-it-yourself free route.
 
 You need one chat model key. Voice output and speech recognition are free by default.
 
@@ -97,5 +97,4 @@ Cloud recognition is usually better at Korean, but local recognition is enough t
 
 ## Contact
 
-- Email: help@vibestash.app
 - Discord "PoE Companion": https://discord.gg/cTN8FhmCjs (questions, bug reports, trial codes)
